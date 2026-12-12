@@ -58,7 +58,7 @@
   },
   {
     "slug": "megamhc-deepinfer-analysis",
-    "title": "MegaMHC 算子实现分析：Cube 侧 HcPost 卸载与 bf16 模拟 FP32",
+    "title": "MegaMHC 算子实现分析",
     "date": "2026-12-12",
     "category": "算子优化",
     "tags": [
