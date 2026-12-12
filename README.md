@@ -9,7 +9,7 @@ index.html          # 入口
 404.html            # 与 index.html 相同，用于 SPA 深链接回退
 .nojekyll           # 关闭 Jekyll 处理
 assets/             # JS / CSS / KaTeX 字体
-images/dsv4/        # 文章里的两张配图
+images/             # 各文章的配图（按 slug/主题分目录）
 content/articles.json  # 从 bundle 里抽出的文章数据（备查/后续编辑）
 build/              # 原始构建产物 + 重新生成脚本
 tools/preview.py    # 本地预览（模拟 GitHub Pages 行为）
@@ -66,6 +66,7 @@ python3 tools/preview.py --base /  # 手动指定部署在域名根目录
 
 | 日期 | 分类 | 标题 |
 |------|------|------|
+| 2026-12-12 | 算子优化 | MegaMHC 算子实现分析：Cube 侧 HcPost 卸载与 bf16 模拟 FP32 |
 | 2026-09-19 | 大模型 | DeepSeek V4 注意力架构拆解：Compressor、Indexer、HCA 与 CSA |
 | 2026-08-20 | 工具使用 | Vim 高效编辑工作流：从入门到肌肉记忆 |
 | 2026-08-12 | 读书笔记 | 《设计模式之禅》读书笔记：SOLID 原则再审视 |
