@@ -66,6 +66,7 @@ python3 tools/preview.py --base /  # 手动指定部署在域名根目录
 
 | 日期 | 分类 | 标题 |
 |------|------|------|
+| 2026-12-15 | 性能分析 | DeepSeek 模型热点算子 MFU/MBU 计算公式 |
 | 2026-12-12 | 算子优化 | FlashMLA 算子实现分析 |
 | 2026-12-12 | 算子优化 | MegaMHC 算子实现分析 |
 | 2026-09-19 | 大模型 | DeepSeek V4 注意力架构拆解：Compressor、Indexer、HCA 与 CSA |
